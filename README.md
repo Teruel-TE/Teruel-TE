@@ -21,30 +21,21 @@
 ---
 
 ## 👨‍💻 Sobre mim
+Olá! Sou Igor Teruel, desenvolvedor em constante aprendizado, interessado em tecnologia e na criação de soluções através da programação.
 
-```javascript
-const igor = {
-    nome: "Igor Teruel",
-    cargo: "Developer in progress",
-    localização: "Brasil 🇧🇷",
+Gosto de explorar diferentes áreas do desenvolvimento, desde aplicações web e APIs até bancos de dados e desenvolvimento de jogos.
 
-    interesses: [
-        "Desenvolvimento Web",
-        "APIs REST",
-        "Banco de Dados",
-        "Desenvolvimento de Jogos"
-    ],
+Estou sempre buscando aprimorar minhas habilidades, conhecer novas tecnologias e transformar ideias em projetos reais.
 
-    linguagens: [
-        "JavaScript",
-        "Python",
-        "Lua / Luau",
-        "HTML & CSS"
-    ],
+Atualmente, meus principais interesses são:
 
-    atualmente: "Aprendendo, desenvolvendo e evoluindo."
-};
-```
+Desenvolvimento Web e APIs REST.
+
+Integração de sistemas e bancos de dados.
+
+Desenvolvimento de jogos.
+
+Aprendizado de novas linguagens e tecnologias.
 
 Gosto de explorar a programação, desenvolver aplicações e entender como as coisas funcionam por trás do código.
 
@@ -80,28 +71,11 @@ Meu foco está no desenvolvimento de aplicações, integração entre sistemas, 
 
 <div align="center">
 
-<a href="https://github.com/Teruel-TE/Cadastros-Delpak">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Teruel-TE&repo=Cadastros-Delpak&theme=transparent&hide_border=true&title_color=FACC15&icon_color=EF4444&text_color=E5E7EB" />
+<a href="https://github.com/Teruel-TE/Trabalho-Final">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Teruel-TE&repo=Trabalho-Final&theme=transparent&hide_border=true&title_color=FACC15&icon_color=EF4444&text_color=E5E7EB" />
 </a>
 
 </div>
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=Teruel-TE&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=FACC15&icon_color=EF4444&text_color=E5E7EB&ring_color=EF4444" />
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Teruel-TE&layout=compact&hide_border=true&bg_color=0D1117&title_color=FACC15&text_color=E5E7EB" />
-
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Teruel-TE&theme=dark&hide_border=true&background=0D1117&ring=FACC15&fire=EF4444&currStreakLabel=FACC15&sideLabels=E5E7EB&dates=999999" />
-
-</div>
-
 ---
 
 ## 📫 Entre em contato
