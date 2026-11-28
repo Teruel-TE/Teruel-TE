@@ -41,13 +41,17 @@ Gosto de explorar diferentes áreas do desenvolvimento, entender como as coisas 
 **Linguagens**
 
 <img src="https://skillicons.dev/icons?i=js,python,lua,cs,html,css&theme=dark" />
+
 <br/><br/>
 
 **Desenvolvimento & Banco de Dados**
+
 <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,sqlite&theme=dark" />
 
 <br/><br/>
+
 **Ferramentas**
+
 <img src="https://skillicons.dev/icons?i=vscode,git,github,robloxstudio&theme=dark" />
 
 </div>
