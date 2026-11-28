@@ -32,8 +32,6 @@ Gosto de explorar diferentes áreas do desenvolvimento, entender como as coisas 
 - Integração de sistemas e bancos de dados.
 - Desenvolvimento de jogos.
 - Exploração de novas linguagens e tecnologias.
-
-Estou sempre buscando aprimorar minhas habilidades, experimentar novas ferramentas e expandir meus conhecimentos, desenvolvendo projetos próprios e enfrentando novos desafios.
 ---
 
 ## 🛠️ Tecnologias & Ferramentas
