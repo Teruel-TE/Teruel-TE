@@ -21,26 +21,20 @@
 ---
 
 ## 👨‍💻 Sobre mim
-Olá! Sou Igor Teruel, desenvolvedor em constante aprendizado, interessado em tecnologia e na criação de soluções através da programação.
+## 👨‍💻 Sobre mim
 
-Gosto de explorar diferentes áreas do desenvolvimento, desde aplicações web e APIs até bancos de dados e desenvolvimento de jogos.
+Olá! Sou **Igor Teruel**, desenvolvedor em constante aprendizado, interessado em tecnologia e na criação de soluções por meio da programação.
 
-Estou sempre buscando aprimorar minhas habilidades, conhecer novas tecnologias e transformar ideias em projetos reais.
+Gosto de explorar diferentes áreas do desenvolvimento, entender como as coisas funcionam por trás do código e transformar ideias em projetos reais.
 
-Atualmente, meus principais interesses são:
+**Atualmente, meus principais interesses são:**
 
-Desenvolvimento Web e APIs REST.
+- Desenvolvimento Web e APIs REST.
+- Integração de sistemas e bancos de dados.
+- Desenvolvimento de jogos.
+- Exploração de novas linguagens e tecnologias.
 
-Integração de sistemas e bancos de dados.
-
-Desenvolvimento de jogos.
-
-Aprendizado de novas linguagens e tecnologias.
-
-Gosto de explorar a programação, desenvolver aplicações e entender como as coisas funcionam por trás do código.
-
-Meu foco está no desenvolvimento de aplicações, integração entre sistemas, APIs e construção de projetos próprios.
-
+Estou sempre buscando aprimorar minhas habilidades, experimentar novas ferramentas e expandir meus conhecimentos, desenvolvendo projetos próprios e enfrentando novos desafios.
 ---
 
 ## 🛠️ Tecnologias & Ferramentas
