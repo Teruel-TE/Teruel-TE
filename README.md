@@ -21,7 +21,6 @@
 ---
 
 ## 👨‍💻 Sobre mim
-## 👨‍💻 Sobre mim
 
 Olá! Sou **Igor Teruel**, desenvolvedor em constante aprendizado, interessado em tecnologia e na criação de soluções por meio da programação.
 
